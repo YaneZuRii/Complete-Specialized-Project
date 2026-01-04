@@ -1,0 +1,245 @@
+.balance-page {
+  padding: 40px 20px;
+  background-color: #f9f9f9;
+  min-height: calc(100vh - 200px);
+}
+
+.balance-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.balance-page h1 {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: 700;
+}
+
+.balance-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 16px;
+  padding: 40px;
+  color: white;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(102, 126, 234, 0.3);
+  margin-bottom: 40px;
+}
+
+.balance-label {
+  font-size: 16px;
+  opacity: 0.9;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.balance-amount {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.balance-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.balance-info i {
+  font-size: 18px;
+}
+
+.transactions-section {
+  background: white;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.transactions-section h2 {
+  font-size: 1.5rem;
+  color: #333;
+  margin-bottom: 24px;
+  font-weight: 600;
+}
+
+.loading {
+  text-align: center;
+  padding: 40px 20px;
+  color: #666;
+  font-size: 16px;
+}
+
+.no-transactions {
+  text-align: center;
+  padding: 60px 20px;
+  color: #666;
+}
+
+.no-transactions p {
+  font-size: 16px;
+}
+
+.transactions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.transaction-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  border-left: 4px solid;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.transaction-item:hover {
+  transform: translateX(4px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.transaction-credit {
+  border-left-color: #28a745;
+}
+
+.transaction-debit {
+  border-left-color: #dc3545;
+}
+
+.transaction-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.transaction-credit .transaction-icon {
+  background: #d4edda;
+  color: #28a745;
+}
+
+.transaction-debit .transaction-icon {
+  background: #f8d7da;
+  color: #dc3545;
+}
+
+.transaction-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.transaction-description {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.transaction-date {
+  font-size: 13px;
+  color: #999;
+}
+
+.transaction-amount {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.amount {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.amount.credit {
+  color: #28a745;
+}
+
+.amount.debit {
+  color: #dc3545;
+}
+
+.balance-after {
+  font-size: 12px;
+  color: #999;
+}
+
+@media (max-width: 768px) {
+  .balance-page {
+    padding: 20px 15px;
+  }
+
+  .balance-page h1 {
+    font-size: 2rem;
+    margin-bottom: 24px;
+  }
+
+  .balance-card {
+    padding: 30px 20px;
+  }
+
+  .balance-amount {
+    font-size: 2.5rem;
+  }
+
+  .transactions-section {
+    padding: 20px;
+  }
+
+  .transaction-item {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .transaction-description {
+    font-size: 15px;
+  }
+
+  .amount {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .balance-page {
+    padding: 15px 10px;
+  }
+
+  .balance-page h1 {
+    font-size: 1.5rem;
+  }
+
+  .balance-card {
+    padding: 24px 16px;
+  }
+
+  .balance-amount {
+    font-size: 2rem;
+  }
+
+  .transaction-item {
+    flex-wrap: wrap;
+  }
+
+  .transaction-amount {
+    width: 100%;
+    align-items: flex-start;
+    margin-top: 8px;
+  }
+}
+
